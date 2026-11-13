@@ -41,11 +41,18 @@ Cada detector retorna um **score entre 0 e 1**. Quanto maior o score, maior a ev
 ```text
 tcc_repository/
 ├── external/                 # repositórios originais dos detectores
+├── notebooks/
+│        └── analysis_results.ipynb  # gera tabelas e gráficos a partir dos CSVs
+├── scripts/                    # scripts auxiliares, como geração de diagramas
+├── results/
+│        ├── experiment_resolution.csv
+│        ├── metrics_by_resolution.csv
+│        └── figures/
 ├── weights/                  # pesos pré-treinados
 ├── src/
-│   ├── detection/            # wrappers dos cinco detectores
-│   ├── aggregation/          # estratégias de ensemble
-│   └── config.py             # caminhos do projeto
+│        ├── detection/       # wrappers dos cinco detectores
+│        ├── aggregation/     # estratégias de ensemble
+│        └── config.py        # caminhos do projeto
 ├── results/                  # CSVs gerados pelos experimentos
 ├── run.py                    # executa a inferência no dataset
 ├── analyze_results.py        # transforma scores em métricas
@@ -110,6 +117,8 @@ Abra `notebooks/analysis_results.ipynb` no VS Code, selecione o kernel `Python (
 
 ### `experiment_resolution.csv`
 
+arquivo publicado contém 6.600 registros, correspondentes às mesmas 1.650 imagens avaliadas em quatro condições de resolução. Em cada resolução, a amostra contém 900 imagens sintéticas, distribuídas igualmente entre nove geradores, e 750 imagens reais, distribuídas igualmente entre as fontes COCO, FFHQ e LAION.
+
 Contém uma linha por imagem e resolução. As colunas mais importantes são:
 
 | Coluna | Significado |
@@ -123,6 +132,8 @@ Contém uma linha por imagem e resolução. As colunas mais importantes são:
 | colunas dos detectores | Score individual de cada detector. |
 | `Média`, `Mediana`, `Percentil 75`, `Percentil 90`, `Máximo`, `Mínimo` | Formas de combinar os cinco scores em um score de ensemble. |
 | `Votação da Maioria` | Proporção de detectores que classificaram a imagem como sintética usando threshold 0,5. |
+
+As imagens da fonte RAISE não fazem parte da amostra final publicada. Elas foram removidas antes do cálculo das métricas para manter a composição definida para o experimento.
 
 ### `metrics_by_resolution.csv`
 
