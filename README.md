@@ -132,7 +132,7 @@ tcc_repository/
 O `Makefile` usa o `cmd.exe`, então os atalhos funcionam no Windows:
 
 ```powershell
-git clone --recursive https://github.com/JmCassemiro/tcc_repository.git
+git clone --recursive https://github.com/Inatel-TCC-ML/tcc_repository.git
 cd tcc_repository
 make setup     # cria a .venv, baixa os submódulos, instala as dependências e baixa os pesos
 make run       # roda o experimento e grava results/experiment_resolution.csv
@@ -145,7 +145,7 @@ Use `make help` para ver todos os comandos.
 ### Linux e macOS
 
 ```bash
-git clone --recursive https://github.com/JmCassemiro/tcc_repository.git
+git clone --recursive https://github.com/Inatel-TCC-ML/tcc_repository.git
 cd tcc_repository
 python3 -m venv .venv
 source .venv/bin/activate
