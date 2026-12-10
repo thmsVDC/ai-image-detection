@@ -24,6 +24,7 @@ CommunityForensics-Eval ──► 1.650 imagens × 4 resoluções ──► 5 de
 - [Como adicionar um detector](#como-adicionar-um-detector)
 - [Limitações](#limitações)
 - [Referências](#referências)
+- [Autores](#autores)
 - [Licença](#licença)
 
 ## Principais resultados
@@ -265,6 +266,18 @@ Para comparar os modelos, olhe recall e especificidade juntos: recall alto com e
 - D. Karageorgiou, S. Papadopoulos, I. Kompatsiaris e E. Gavves. *Any-Resolution AI-Generated Image Detection by Spectral Learning*. CVPR, 2025.
 
 Cada detector mantém a licença do seu repositório original, nos submódulos em `external/`.
+
+## Autores
+
+Trabalho de Conclusão de Curso de Engenharia de Software do Inatel, 2026.
+
+| Nome | GitHub |
+|---|---|
+| João Marcos Cassemiro Delfino | [@JmCassemiro](https://github.com/JmCassemiro) |
+| Pedro Vilas Boas Vasconcelos | [@PedroVilasBoasVasconcelos](https://github.com/PedroVilasBoasVasconcelos) |
+| Thomas Victor Dias Carvalho | [@thmsVDC](https://github.com/thmsVDC) |
+
+**Orientador:** Prof. Me. Marcelo Vinícius Cysneiros Aragão ([@marcelovca90](https://github.com/marcelovca90))
 
 ## Licença
 
