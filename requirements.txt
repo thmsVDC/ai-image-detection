@@ -44,7 +44,7 @@ numpy==2.5.4
 opencv-python==4.10.0.84
 packaging==26.3
 pandas==3.0.6
-pillow==12.3.0
+pillow==13.0.0
 pluggy==1.6.0
 propcache==0.5.4
 pyarrow==26.0.0
