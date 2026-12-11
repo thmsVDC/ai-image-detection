@@ -51,7 +51,7 @@ pyarrow==26.0.0
 pyparsing==3.3.3
 pytest==8.3.3
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pytz==2026.5
 PyYAML==6.0.3
 regex==2024.11.6
